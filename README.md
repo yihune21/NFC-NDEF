@@ -1,2 +1,2 @@
 # NFC-NDEF
-NDEF library for encoding and decoding
+NFC Data Exchange Format (NDEF) library for encoding and decoding
